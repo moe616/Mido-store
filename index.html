@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mido Store | Digital Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: #ffffff;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: linear-gradient(90deg, #000000, #1a1a1a);
+    }
+    header h1 {
+      color: #ffd700;
+      margin: 0;
+    }
+    .lang-switch {
+      margin-top: 10px;
+    }
+    .lang-switch button {
+      background: none;
+      border: 1px solid #ffd700;
+      color: #ffd700;
+      padding: 5px 10px;
+      margin: 0 5px;
+      cursor: pointer;
+    }
+    .container {
+      padding: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(255,215,0,0.2);
+    }
+    .card h3 {
+      color: #ffd700;
+    }
+    .order-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background-color: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #000000;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+    .ar {
+      display: none;
+      direction: rtl;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Mido Store</h1>
+  <p class="en">Digital Services – Fast & Trusted</p>
+  <p class="ar">خدمات رقمية – سرعة و ثقة</p>
+  <div class="lang-switch">
+    <button onclick="setLang('en')">EN</button>
+    <button onclick="setLang('ar')">AR</button>
+  </div>
+</header><div class="container">
+  <h2 class="en">Our Services</h2>
+  <h2 class="ar">خدماتنا</h2>  <div class="products">
+    <div class="card">
+      <h3 class="en">Social Media Followers</h3>
+      <h3 class="ar">متابعين سوشيال ميديا</h3>
+      <p class="en">Instagram, TikTok, Facebook & more</p>
+      <p class="ar">انستغرام، تيك توك، فيسبوك والمزيد</p>
+      <a class="order-btn" href="https://wa.me/96171176548" target="_blank">Order via WhatsApp</a>
+    </div><div class="card">
+  <h3 class="en">PUBG UC</h3>
+  <h3 class="ar">شدات ببجي</h3>
+  <p class="en">Fast & safe UC charging</p>
+  <p class="ar">شحن شدات بسرعة و أمان</p>
+  <a class="order-btn" href="https://wa.me/96171176548" target="_blank">Order via WhatsApp</a>
+</div>
+
+<div class="card">
+  <h3 class="en">Netflix & Shahid</h3>
+  <h3 class="ar">نتفليكس و شاهد</h3>
+  <p class="en">Affordable subscription plans</p>
+  <p class="ar">اشتراكات بأسعار مناسبة</p>
+  <a class="order-btn" href="https://wa.me/96171176548" target="_blank">Order via WhatsApp</a>
+</div>
+
+  </div>
+</div><footer>
+  <p>© 2026 Mido Store – All Rights Reserved</p>
+</footer><script>
+  function setLang(lang) {
+    document.querySelectorAll('.en').forEach(el => el.style.display = lang === 'en' ? 'block' : 'none');
+    document.querySelectorAll('.ar').forEach(el => el.style.display = lang === 'ar' ? 'block' : 'none');
+  }
+  setLang('en');
+</script></body>
+</html>
